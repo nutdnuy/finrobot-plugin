@@ -1,0 +1,12 @@
+finrobot-plugin
+Copyright 2026 Nuthdanai Wangpratham
+
+This plugin is an independent workflow adapter for AI4Finance Foundation's FinRobot project.
+It does not include or vendor FinRobot source code.
+
+FinRobot upstream:
+https://github.com/AI4Finance-Foundation/FinRobot
+
+FinRobot is distributed by AI4Finance Foundation under the Apache License 2.0 in the inspected repository.
+All upstream names and trademarks belong to their respective owners.
+

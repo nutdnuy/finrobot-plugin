@@ -1,0 +1,23 @@
+{
+  "name": "finrobot-plugin",
+  "description": "Marketplace for the FinRobot Research plugin.",
+  "owner": {
+    "name": "nutdnuy",
+    "url": "https://github.com/nutdnuy"
+  },
+  "metadata": {
+    "description": "Claude-compatible Agent-native plugin for safer FinRobot equity research report setup, provenance, output audit, and hardening workflows."
+  },
+  "plugins": [
+    {
+      "name": "finrobot-plugin",
+      "description": "Prepare audited FinRobot equity research workflows without bundling credentials or running live jobs by default.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "nutdnuy",
+        "url": "https://github.com/nutdnuy"
+      }
+    }
+  ]
+}

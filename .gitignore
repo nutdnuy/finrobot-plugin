@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+outputs/
+*.log
+config.ini
+OAI_CONFIG_LIST
+config_api_keys
+

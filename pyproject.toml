@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finrobot-plugin"
+version = "0.1.0"
+description = "Claude Code and Codex plugin helper for safer FinRobot workflows."
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "nutdnuy" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+

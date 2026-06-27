@@ -1,0 +1,42 @@
+{
+  "name": "finrobot-plugin",
+  "version": "0.1.0",
+  "description": "Agent-native FinRobot workflow plugin for safe equity research report setup, provenance, audit, and hardening.",
+  "author": {
+    "name": "nutdnuy",
+    "url": "https://github.com/nutdnuy"
+  },
+  "homepage": "https://github.com/nutdnuy/finrobot-plugin",
+  "repository": "https://github.com/nutdnuy/finrobot-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "finrobot",
+    "finance",
+    "equity-research",
+    "llm-agents",
+    "claude-code",
+    "codex-agent",
+    "provenance",
+    "audit"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "FinRobot Research",
+    "shortDescription": "Prepare audited FinRobot equity research workflows.",
+    "longDescription": "A Claude Code and Codex Agent-native plugin that adapts AI4Finance FinRobot into safer local workflows for equity research report setup, command generation, provenance records, output audit, and pre-deployment hardening checks. It does not vendor FinRobot, does not include API keys, and does not run live report generation unless explicitly requested in a trusted workspace.",
+    "developerName": "nutdnuy",
+    "category": "Data & Analytics",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
+    "websiteURL": "https://github.com/nutdnuy/finrobot-plugin",
+    "defaultPrompt": [
+      "Create a FinRobot equity report run folder.",
+      "Build safe FinRobot report commands.",
+      "Audit this FinRobot output folder."
+    ],
+    "brandColor": "#0E7C66"
+  }
+}

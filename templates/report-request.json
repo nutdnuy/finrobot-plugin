@@ -1,0 +1,15 @@
+{
+  "company_ticker": "NVDA",
+  "company_name": "NVIDIA Corporation",
+  "peer_tickers": ["AMD", "INTC"],
+  "years_limit": 5,
+  "generate_text_sections": true,
+  "generate_pdf": true,
+  "forecast_assumptions": {
+    "revenue_growth_2025": 0.05,
+    "revenue_growth_2026": 0.06,
+    "revenue_growth_2027": 0.04,
+    "margin_improvement": 0.01
+  },
+  "notes": "Scenario inputs for research use only. Keep API keys outside this file."
+}

@@ -1,0 +1,25 @@
+{
+  "name": "finrobot-plugin",
+  "version": "0.1.0",
+  "description": "Agent-native FinRobot workflow plugin for safe equity research report setup, provenance, audit, and hardening.",
+  "author": {
+    "name": "nutdnuy",
+    "url": "https://github.com/nutdnuy"
+  },
+  "homepage": "https://github.com/nutdnuy/finrobot-plugin",
+  "repository": "https://github.com/nutdnuy/finrobot-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "finrobot",
+    "finance",
+    "equity-research",
+    "llm-agents",
+    "claude-code",
+    "codex-agent",
+    "provenance",
+    "audit"
+  ],
+  "skills": [
+    "./skills/finrobot-financial-research"
+  ]
+}
